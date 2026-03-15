@@ -105,4 +105,8 @@ java SumAverage
 
 ## Learning Goal
 
+<<<<<<< HEAD
 Use this repository as a quick revision set: open one file, run it, modify input data, and observe how output changes with each Java 8 feature.
+=======
+Use this repository as a quick revision set: open one file, run it, modify input data, and observe how output changes with each Java 8 feature.
+>>>>>>> d25bbbb (added practice files)
